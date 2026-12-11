@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copy to res/values/config.xml (git-ignored) and fill in your own values. -->
+<resources>
+  <!-- Shared secret sent as the X-N4 header and as the first line of the audio sink connection. -->
+  <string name="token">CHANGE_ME</string>
+  <!-- TV box addresses, comma separated, LAN address first, then an overlay/VPN address as fallback. -->
+  <string name="box_hosts">192.0.2.10,100.64.0.12</string>
+</resources>
